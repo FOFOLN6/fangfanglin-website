@@ -1,46 +1,57 @@
-[README.md](https://github.com/user-attachments/files/29850531/README.md)
 # Fangfang Lin, IBCLC — Website
 
-Bilingual (English / Mandarin) marketing website for Fangfang Lin, an
-International Board Certified Lactation Consultant (IBCLC) providing
-in-home breastfeeding and lactation support to families across Toronto,
-the Greater Toronto Area, York Region, Durham Region, Peel Region, and
-Halton Region.
+**Live site: [fangfanglin.com](https://fangfanglin.com)**
 
-Static HTML/CSS/JS site, no build step or dependencies required.
+A bilingual (English / 中文) website for my lactation consulting practice, offering in-home breastfeeding support across Toronto, the GTA, York, Durham, Peel and Halton regions. I designed, wrote and built it myself as a static site with no frameworks or build tools.
+
+<p>
+  <img src="docs/screenshots/home-desktop.png" alt="Home page on desktop" width="72%">
+  &nbsp;
+  <img src="docs/screenshots/home-mobile.png" alt="Home page on mobile" width="22%">
+</p>
+
+## Features
+
+- **One-click language switch** between English and Mandarin, remembered across pages with `localStorage`
+- **Responsive layout** for phones, tablets and desktops
+- **Search-engine ready:** page titles and meta descriptions, `sitemap.xml`, `robots.txt` and schema.org structured data
+- **Clear booking paths:** "Book", "Call / Text" and contact buttons on every page
+- **Seven pages:** home, about, services, insurance receipts, breastfeeding resources, FAQ, and contact with service area
+- **Careful wording:** content stays within the scope of lactation consulting and avoids medical language such as "diagnose" or "treat"
+
+## Tech
+
+HTML5 · CSS3 · vanilla JavaScript · no dependencies
 
 ## Structure
 
 ```
-index.html         Home
-about.html          About Fangfang
-services.html        Services offered
-insurance.html       Insurance / receipt information
-resources.html        Breastfeeding articles
-faq.html             Frequently asked questions
-contact.html          Contact / booking / service area
-sitemap.xml, robots.txt
-assets/
-  css/style.css       Site styles
-  js/site.js           Language toggle (EN/中文) + scroll animations
-  images/               Logo and photos
+fangfanglinwebsiteupdated/
+├── index.html          Home
+├── about.html          About
+├── services.html       Services
+├── insurance.html      Insurance and receipts
+├── resources.html      Breastfeeding articles
+├── faq.html            Frequently asked questions
+├── contact.html        Contact, booking and service area
+├── sitemap.xml
+├── robots.txt
+└── assets/
+    ├── css/style.css   Styles
+    ├── js/site.js      Language toggle and scroll animations
+    └── images/         Logo and photos
+docs/screenshots/       Screenshots for this README
 ```
 
-## Local preview
+## Run Locally
 
-No build tools needed — just serve the folder and open it in a browser:
-
-```
+```bash
+cd fangfanglinwebsiteupdated
 python3 -m http.server 8000
 ```
 
-Then visit `http://localhost:8000/`.
+Then open `http://localhost:8000/`.
 
-## Notes
+## Author
 
-- Language toggle is client-side (`assets/js/site.js`), switching
-  between `.en` / `.zh` elements based on a `lang-en` / `lang-zh` class
-  on `<body>`, persisted in `localStorage`.
-- Content intentionally avoids clinical/medical-sounding language
-  (e.g. "diagnose", "treat") to stay clearly scoped to lactation
-  consulting rather than medical practice.
+**Fangfang (Liora) Lin, IBCLC** · [fangfanglin.com](https://fangfanglin.com) · [GitHub](https://github.com/FOFOLN6)
